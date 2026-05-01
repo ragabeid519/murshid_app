@@ -6,6 +6,19 @@
 
 Murshid is a comprehensive **lecture and course management application** designed to streamline communication and coordination between professors and students. The app enables professors to create courses, manage schedules, track student attendance, and send notifications, while students can view their schedules, enroll in courses, and receive important updates.
 
+## 🎥 Demo Video
+
+Watch the Murshid App in action:
+
+https://github.com/ragabeid519/murshid_app/raw/master/assets/videos/murshid_app_video.mp4
+
+**Video Highlights:**
+- User authentication (Professor & Student sign up/login)
+- Course management and enrollment
+- Schedule viewing and management
+- Real-time notifications
+- Location-based attendance tracking
+
 ## 📱 Features
 
 ### For Professors
